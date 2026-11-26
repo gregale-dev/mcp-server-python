@@ -1,5 +1,7 @@
 # Remote MCP server in Python that scales to zero
 
+[![Deploy on Gregale](https://gregale.dev/deploy-badge.svg)](https://gregale.dev/deploy?repo=https://github.com/gregale-dev/mcp-server-python)
+
 A stateless Streamable HTTP [MCP](https://modelcontextprotocol.io) server in
 Python (`server.py`), ready to deploy as a remote HTTPS endpoint on
 [Gregale](https://gregale.dev). Runs from Python's standard library + `PyJWT`
