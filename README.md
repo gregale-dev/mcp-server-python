@@ -54,6 +54,14 @@ gregale mcp server deploy --path . --name my-mcp --size small
 An `AGENTS.md` guide for coding agents (Claude Code, Cursor, Antigravity,
 Codex) is included in this repository.
 
+## Guides
+
+On [gregale.dev](https://gregale.dev):
+
+- [Where to host a Python FastMCP remote MCP server with auth and scale-to-zero](https://gregale.dev/articles/host-python-fastmcp-server)
+- [Where to host an MCP server](https://gregale.dev/articles/mcp-server-hosting)
+- [Hosting platforms with an MCP server that deploys, reads logs and rolls back](https://gregale.dev/articles/hosting-mcp-server-deploy-logs-rollback)
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
